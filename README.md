@@ -335,3 +335,7 @@ Bu külliyatı bilimsel makalelerinizde veya araştırmalarınızda kullanırken
 ## ⚖️ Lisans
 
 Bu külliyatta üretilen araştırma metinleri, dizinler, transkripsiyonlar ve saha notları [CC BY-SA 4.0 (Creative Commons Alıntı-BenzerPaylaşım 4.0 Uluslararası)](https://creativecommons.org/licenses/by-sa/4.0/) lisansı ile kamuya sunulmaktadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
